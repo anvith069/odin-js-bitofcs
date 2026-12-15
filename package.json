@@ -1,0 +1,23 @@
+{
+  "name": "odin-js-bitofcs",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/anvith069/odin-js-bitofcs#readme",
+  "bugs": {
+    "url": "https://github.com/anvith069/odin-js-bitofcs/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anvith069/odin-js-bitofcs.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
