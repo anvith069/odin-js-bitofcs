@@ -3,7 +3,7 @@ const { prependListener } = require("node:cluster");
 class Node {
     constructor(value = null,node = null){
         this.data = value;
-        this.next = null;
+        this.next = node;
     }
 };
 
