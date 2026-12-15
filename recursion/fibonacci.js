@@ -1,6 +1,3 @@
-
-
-
 const fibs = function(number){
     let first = 0,second = 1;
     const array = [first,second];
